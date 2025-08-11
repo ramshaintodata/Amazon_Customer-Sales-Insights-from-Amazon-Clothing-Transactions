@@ -22,3 +22,13 @@ Key KPIs Total Revenue: 6781802.31
 Orders: 25000
 
 AOV: 271.27
+
+
+Data Quality report
+
+Summary:
+
+Missingness: About 5% missing across several categorical columns (device_type, payment_method, customer_age_group, region, brand). Small missingness in price and delivery_days.
+Anomalies: No nonpositive prices/quantities, discounts within range, ratings within 1–5, delivery days nonnegative, no duplicate order_id. 
+Inconsistencies: main_category shows casing/whitespace inconsistencies (e.g., Baby vs baby).
+Cleaning steps: trimming strings, standardizing categorical casing, imputing missing categoricals using (mean, mode), clipping discount and rating to valid ranges, recompute final_price from components, and handling any negative or invalid numeric values.
